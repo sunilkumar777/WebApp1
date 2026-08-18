@@ -6,6 +6,7 @@ namespace WebApp18.Controllers
 {
     public class HomeController : Controller
     {
+        
         private readonly ILogger<HomeController> _logger;
 
         public HomeController(ILogger<HomeController> logger)
@@ -13,6 +14,10 @@ namespace WebApp18.Controllers
             _logger = logger;
         }
 
+        public IActionResult Profile()
+        {
+            return View();
+        }
         public IActionResult Index()
         {
             return View();
